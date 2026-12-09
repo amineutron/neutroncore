@@ -47,7 +47,7 @@
 - Demande de l'utilisateur en fin de session : les routines ne sont pas ce qu'il attendait. Il veut une section « automatisations » : creation par blocs (declencheur, conditions, actions tires des elements de neutroncore et de Lyra), execution automatique, et affichage dans l'agenda quand elles sont horaires. A concevoir avec lui avant de coder.
 - Automatisations (branche `feat/automations`) : section dediee avec editeur par blocs quand / si / alors, moteur dans l'API (evenements, sondage, horaires), historique des passages, affichage dans l'agenda ; les routines y sont fondues (declencheur « a la main »). Hauteur des lampes reglable en les glissant dans la vue 3D. Verifie dans la demo ; sur l'API reelle, une automatisation d'essai sans effet creee, lancee et supprimee. Aucune automatisation reelle creee pour l'utilisateur.
 - Incident de manipulation pendant le commit du moteur : une commande `git stash` parasite a mis de cote `routers/overseerr.py` et `routers/tracking.py` (modifications en cours d'une autre session) ; restaures aussitot par `git stash pop`, a l'identique, sans redemarrage de l'API entre-temps.
-- Action « phrase a Lyra » : etudiee, non construite. Voir la section Automatisations de CLAUDE.md.
+- Action « phrase a Lyra » : etudiee, non construite. Voir `docs/notes/automatisations.md`.
 - Ouvert : l'IP tailnet reste dans l'historique git de lyra-control-api (depot prive) ; `recover-qbittorrent.sh` de media-server garde un chemin absolu (depot avec des modifications en cours, non touche).
 
 ## 2026-10-07 — automatisations v2, diagramme, action Lyra (suite de la session « neutroncore upgrade IDEA »)
